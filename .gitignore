@@ -1,0 +1,6 @@
+/target/
+/build/
+/tools/wasm-bindgen
+*.log
+*.png
+!docs/screenshots/*.png
